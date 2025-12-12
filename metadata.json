@@ -1,0 +1,7 @@
+{
+  "name": "Nova Studio Kaggle MVP 1",
+  "description": "A dynamic and versatile productivity SaaS platform. This initial version showcases the theme engine and home page layout.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
